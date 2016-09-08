@@ -1,0 +1,2 @@
+9/8/2016
+Downloaded Xamarin and Microsoft Visual Studios 2015 Community Edition. However, multiple errors from the IDE due to Xamarin messing around with JDK and SDK files caused me to move to Android Studio (an IntelliJ skin). Errors persisted though with the android emulator taking up too much RAM and causing the ADB connection to terminate. Looking into other Emulator options currently.
