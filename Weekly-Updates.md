@@ -13,3 +13,12 @@ This week I didn't get as much done as I had hoped. I met with Dobies Wednesday 
 
 Sprint 2 - Week 1 - 9/29/16
 This week I attempted to finish up working on the ListView with editable TextBoxes to showcase the added usernames to a group. However I found that it was much more complicated than it looked, and that many other people online found that it didn't work as well as it should. The biggest gripe was that focus would be gained and lost haphazardly when scrolling through the ListView. Because of this I am instituting two simple buttons instead. One of the buttons will add a user to the group, and the other will remove a user from the group. There will be a large TextView number to the right of the buttons that display the current number of users that will be in the newly formed group. The group size currently is limited from 2 to 10 inclusive. I also decided to use SQLite as my database instead of DynamoDB from AWS. This is because AWS was asking me for a credit card to use their DynamoDB in case I ever used more data than the free version gives. However I know I will never break through that ceiling and I didn't want to give Amazon my credit card just so I could use DynamoDB. I wrote all of the SQL commands to create the tables in a seperate java class, and am looking into ways of allowing the different activites to access all of the tables seamlessly.
+
+Sprint 2 - Week 2 - 10/6/16
+Didn't achieve much this week due to midterms.
+
+Sprint 2 - Week 3 - 10/13/16
+Didn't achieve much this week due to Fall Break
+
+Sprint 2 - Week 4 - 10/20/16
+Worked more on the database. Created objects for all tables in database and getters and setters for each. Testing different methods of implementing database hoping to find something that allows multiple activities to pull from a single database. 
