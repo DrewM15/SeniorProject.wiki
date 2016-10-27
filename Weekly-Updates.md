@@ -22,3 +22,6 @@ Didn't achieve much this week due to Fall Break
 
 Sprint 2 - Week 4 - 10/20/16
 Worked more on the database. Created objects for all tables in database and getters and setters for each. Testing different methods of implementing database hoping to find something that allows multiple activities to pull from a single database. 
+
+Sprint 3 - Week 1 - 10/27/16
+Managed to link the database to the Main Activity by adding another class in between the database and the main activity class. Tested the databases ability to work on other activities by accessing the same information and it worked. Going to update the CRUD functions and add the rest of them for use in the activities. Will also continue to add the activity pages once the database is completed.
